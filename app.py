@@ -45,6 +45,15 @@ st.caption("Turns a hiring request into an evidence-backed market brief from liv
 with st.sidebar:
     ss.user_id = st.text_input("User id (for remembered preferences)", value=ss.user_id)
     review = st.checkbox("Let me review the search plan before fetching", value=False)
+    with st.expander("Setup check"):
+        # Shows only whether each key is set and its length - never the value.
+        from scout import config as _cfg
+        for name, value, expected in (("GEMINI_API_KEY", _cfg.GEMINI_API_KEY, None),
+                                      ("ADZUNA_APP_ID", _cfg.ADZUNA_APP_ID, 8),
+                                      ("ADZUNA_APP_KEY", _cfg.ADZUNA_APP_KEY, 32)):
+            ok = bool(value) and (expected is None or len(value) == expected)
+            hint = f"{len(value)} chars" + (f" (expected {expected})" if expected else "")
+            st.caption(f"{'✅' if ok else '⚠️'} {name}: {'set, ' + hint if value else 'missing'}")
     if st.button("New request"):
         ss.thread_id, ss.result = None, None
         st.rerun()
