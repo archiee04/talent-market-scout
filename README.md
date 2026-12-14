@@ -1,5 +1,8 @@
 # Talent Market Scout Agent
 
+**Live demo:** https://talent-market-scout-vfjl.onrender.com  
+_Free Render instance: the first load after idling can take about a minute._
+
 A human-in-the-loop agent, built with **LangGraph** and **LangChain**, that turns a hiring request
 ("Data Analyst, Bangalore") into an evidence-backed market brief: how many jobs are open, what they
 pay, which skills employers want, and how hard the role will be to hire. Data comes from live
