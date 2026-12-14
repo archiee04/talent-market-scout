@@ -1,6 +1,7 @@
 # Talent Market Scout Agent
 
 **Live demo:** https://talent-market-scout-vfjl.onrender.com  
+**Demo video (part 1):** https://www.loom.com/share/4d2a6526c3134dc8906d7779a7dfbde1  
 _Free Render instance: the first load after idling can take about a minute._
 
 A human-in-the-loop agent, built with **LangGraph** and **LangChain**, that turns a hiring request
