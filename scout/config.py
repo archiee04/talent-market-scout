@@ -10,14 +10,20 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
+def _secret(name: str) -> str:
+    """Env value with stray whitespace/quotes removed (common when pasting into a dashboard)."""
+    return os.getenv(name, "").strip().strip("\"'").strip()
+
+
 # --- Secrets / providers -----------------------------------------------------
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_API_KEY = _secret("GEMINI_API_KEY")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GEMINI_FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash")
 LLM_TIMEOUT_SECONDS = float(os.getenv("LLM_TIMEOUT_SECONDS", "60"))
 
-ADZUNA_APP_ID = os.getenv("ADZUNA_APP_ID", "")
-ADZUNA_APP_KEY = os.getenv("ADZUNA_APP_KEY", "")
+ADZUNA_APP_ID = _secret("ADZUNA_APP_ID")
+ADZUNA_APP_KEY = _secret("ADZUNA_APP_KEY")
 ADZUNA_BASE_URL = "https://api.adzuna.com/v1/api/jobs"
 
 # --- Routing decisions ---------------------------------------------------------
