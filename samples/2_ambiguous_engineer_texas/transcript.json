@@ -1,0 +1,12 @@
+{
+  "request": "Engineer, Texas",
+  "pauses": [
+    {
+      "kind": "clarify",
+      "questions": [
+        "What specific engineering discipline are you hiring for? (e.g. Software Engineer, Civil Engineer, Mechanical Engineer)"
+      ],
+      "answer": "Software engineer, anywhere in Texas"
+    }
+  ]
+}

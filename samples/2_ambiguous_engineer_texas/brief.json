@@ -1,0 +1,102 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "generated_at": "2026-12-14T11:22:35+00:00",
+  "summary": "The Texas software engineer market shows active demand with 191 postings analyzed out of 1,273 matching ads across 88 distinct employers. Over half of the postings were posted in the last 7 days, indicating a very fast-moving hiring environment. For positions disclosing pay, the median salary sits at 171,438 dollars.",
+  "insights": [
+    {
+      "finding": "The market includes 88 distinct employers competing across 191 analyzed postings.",
+      "confidence": "High",
+      "postings_count": 191,
+      "evidence_key": "demand.volume",
+      "sample_posting_ids": []
+    },
+    {
+      "finding": "Recency is strong with 55% of roles posted in the last 7 days and 78% in the last 14 days.",
+      "confidence": "High",
+      "postings_count": 191,
+      "evidence_key": "demand.recency",
+      "sample_posting_ids": []
+    },
+    {
+      "finding": "Elastic leads hiring activity with 36 postings, contributing to a top 5 share of 37%.",
+      "confidence": "High",
+      "postings_count": 191,
+      "evidence_key": "demand.top_employers",
+      "sample_posting_ids": []
+    },
+    {
+      "finding": "Across 16 postings with pay, the median salary is 171,438 with a 75th percentile of 190,400.",
+      "confidence": "Medium",
+      "postings_count": 16,
+      "evidence_key": "pay.range",
+      "sample_posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272946",
+        "5984561747",
+        "5975947797"
+      ]
+    },
+    {
+      "finding": "Java is the most prominent skill mentioned in 17 postings representing 9% of the total.",
+      "confidence": "Medium",
+      "postings_count": 17,
+      "evidence_key": "skills.java",
+      "sample_posting_ids": [
+        "5996234281",
+        "5977494866",
+        "6000488072",
+        "5977571764",
+        "5989981226"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 131150.0,
+      "median": 171438.0,
+      "high": 190400.0,
+      "based_on_postings": 16,
+      "note": "Middle 50% of disclosed, annualised pay (Medium confidence)."
+    },
+    "lead_skills": [
+      "Java",
+      "C++",
+      "Linux",
+      "C",
+      "AWS",
+      "Python"
+    ],
+    "rationale": "Software Engineer is the most common and clear job title in the market. Aligning the required tech stack with top-mentioned skills like Java, C++, and Linux will attract the right talent pool."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "High distinct employer count combined with a rapid share of fresh postings makes the hiring landscape competitive."
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "questions": [
+          "What specific engineering discipline are you hiring for? (e.g. Software Engineer, Civil Engineer, Mechanical Engineer)"
+        ],
+        "answer": "Software engineer, anywhere in Texas"
+      }
+    ],
+    "postings_analysed": 191,
+    "fetch_attempts": 1,
+    "queries_run": [
+      "[attempt 1] 'software engineer' in Texas (us, 30d, title): 200 returned",
+      "[attempt 1] 200 raw -> 9 duplicates, 0 off-target titles removed -> 191 total kept"
+    ],
+    "assumptions": [
+      "Assumed 'Engineer' means Software Engineer, based on user clarification 'Software engineer, anywhere in Texas'"
+    ],
+    "warnings": [
+      "2 extracted skill mentions were dropped because they did not appear in the posting text."
+    ]
+  }
+}
