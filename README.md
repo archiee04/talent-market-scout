@@ -109,6 +109,8 @@ python -m pytest -q
 Each folder has `brief.json`, `brief.md`, `transcript.json` (questions asked and answers) and `postings.json` (the evidence).
 
 ## Known limitations
+See also [WRITEUP.md](WRITEUP.md), which covers the architecture rationale, human-in-the-loop, honest failure modes and next steps.
+
 * **Adzuna descriptions are truncated to about 500 characters**, so skill counts undercount. A skill listed further down the full ad is invisible. Skill shares should be read as a lower bound.
 * **Pay disclosure is low in some markets** (around 7% for Data Analyst in Bangalore), so the salary band can rest on a handful of postings. It is tagged Low confidence and marked directional.
 * **Recruiter and aggregator ads are messy:** duplicates across cities, and implausible pay (for example welder ads listing 12–48 LPA). Exact and near-exact duplicates are removed, but a recruiter reposting with different wording is not.
