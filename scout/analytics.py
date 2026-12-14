@@ -25,6 +25,12 @@ _MULTIPLIER = {"hour": HOURS_PER_YEAR, "day": 260, "month": 12, "year": 1}
 # (Used only when the ad text gives no period cue.)
 _HOURLY_CEILING = {"INR": 3000, "default": 300}
 _MONTHLY_CEILING = {"INR": 250_000, "default": 15_000}
+# Largest raw figure that can plausibly be a pay rate for that period.
+_RAW_CEILING = {
+    "hour": _HOURLY_CEILING,
+    "day": {"INR": 30_000, "default": 2_500},
+    "month": _MONTHLY_CEILING,
+}
 
 # Approximate static FX (units per 1 USD). Only used when the user asks for a
 # currency different from the market's. Clearly flagged as an approximation.
@@ -52,7 +58,10 @@ def infer_period(amount: float, text: str, currency: str) -> str:
     2. otherwise the magnitude (50 USD is hourly, 5,000 USD monthly, 90,000 yearly).
     """
     for period, pattern in _PERIOD_CUES.items():
-        if pattern.search(text) and _plausible(amount * _MULTIPLIER[period], currency):
+        # A cue only counts if the raw figure could be that period's pay:
+        # "monthly reports" next to 1,600,000 INR is still an annual salary.
+        raw_ok = amount < _RAW_CEILING[period].get(currency, _RAW_CEILING[period]["default"])
+        if raw_ok and pattern.search(text) and _plausible(amount * _MULTIPLIER[period], currency):
             return period
     if amount < _HOURLY_CEILING.get(currency, _HOURLY_CEILING["default"]):
         return "hour"

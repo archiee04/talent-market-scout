@@ -1,56 +1,50 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "generated_at": "2026-12-14T11:21:33+00:00",
-  "summary": "The Bangalore talent market for Data Analysts features 61 total matching ads spanning 54 distinct employers. Hiring activity is notably fresh with 39% of postings published in the last 7 days and a median age of 9 days. Pay disclosure is sparse at 7%, but the available range shows a median salary of 1,700,000 INR per year.",
+  "generated_at": "2026-12-14T11:26:11+00:00",
+  "summary": "The Bangalore Data Analyst market features 60 analyzed postings from 53 distinct employers, reflecting active recruitment. Pay disclosure is present in 7% of postings, with a median salary of 1,525,000 INR per year. Market demand is active with a median posting age of 10 days.",
   "insights": [
     {
-      "finding": "There are 61 total matching ads distributed across 54 distinct employers in the market.",
+      "finding": "Out of 60 analyzed postings, there are 53 distinct employers recruiting in the market.",
       "confidence": "High",
-      "postings_count": 61,
+      "postings_count": 60,
       "evidence_key": "demand.volume",
       "sample_posting_ids": []
     },
     {
-      "finding": "Recency is strong with a median age of 9 days and 75% of postings published in the last 14 days.",
+      "finding": "The median age of job postings is 10 days, with 38% of roles posted in the last 7 days.",
       "confidence": "High",
-      "postings_count": 61,
+      "postings_count": 60,
       "evidence_key": "demand.recency",
       "sample_posting_ids": []
     },
     {
-      "finding": "Eurofins GSC IT DC leads hiring with 3 postings, contributing to the top 5 employer share of 18%.",
+      "finding": "Only 7% of postings disclose pay information.",
       "confidence": "High",
-      "postings_count": 61,
-      "evidence_key": "demand.top_employers",
-      "sample_posting_ids": []
-    },
-    {
-      "finding": "Only 7% of postings disclose pay to candidates.",
-      "confidence": "High",
-      "postings_count": 61,
+      "postings_count": 60,
       "evidence_key": "pay.disclosure",
       "sample_posting_ids": []
     },
     {
-      "finding": "SQL is the top requested skill, appearing in 6 postings representing a share of 10%.",
+      "finding": "Based on 4 postings with pay, the median annual salary is 1,525,000 INR.",
+      "confidence": "Low",
+      "postings_count": 4,
+      "evidence_key": "pay.range",
+      "sample_posting_ids": [
+        "5987233012",
+        "5997996462",
+        "5993596793",
+        "5967974292"
+      ]
+    },
+    {
+      "finding": "SQL is mentioned in 6 postings, representing 10% of the analyzed ads.",
       "confidence": "Low",
       "postings_count": 6,
       "evidence_key": "skills.sql",
       "sample_posting_ids": [
         "5983734064",
         "5996767200",
-        "6000805227",
-        "5993596793",
-        "5998119869"
-      ]
-    },
-    {
-      "finding": "Python is mentioned in 3 postings, making up a 5% share of the analyzed roles.",
-      "confidence": "Low",
-      "postings_count": 3,
-      "evidence_key": "skills.python",
-      "sample_posting_ids": [
         "6000805227",
         "5993596793",
         "5998119869"
@@ -63,8 +57,8 @@
       "currency": "INR",
       "period": "year",
       "low": 1237500.0,
-      "median": 1700000.0,
-      "high": 6262500.0,
+      "median": 1525000.0,
+      "high": 1687500.0,
       "based_on_postings": 4,
       "note": "Middle 50% of disclosed, annualised pay (Low confidence - directional only, very few postings disclose pay)."
     },
@@ -73,28 +67,23 @@
       "Python",
       "Power BI",
       "PySpark",
-      "Azure",
       "Planview"
     ],
-    "rationale": "Data Analyst is the most common and clear job title with 13 postings. The lead skills reflect the most frequently demanded technical proficiencies in the market."
+    "rationale": "Data Analyst is the most frequent title found in 13 postings, matching the core hiring need. The lead skills are selected based on the highest posting counts in the market."
   },
   "hiring_outlook": {
     "rating": "Competitive",
-    "reason": "The market features many distinct employers and a high share of fresh postings, though evidence volume is relatively thin."
+    "reason": "The market shows active recruitment across 53 distinct employers with a high share of fresh postings."
   },
   "run_notes": {
     "questions_asked": [],
-    "postings_analysed": 61,
+    "postings_analysed": 60,
     "fetch_attempts": 1,
     "queries_run": [
       "[attempt 1] 'Data Analyst' in Bangalore (in, 30d, title): 61 returned",
-      "[attempt 1] 'Business Data Analyst' in Bangalore (in, 30d, title): 2 returned",
-      "[attempt 1] 'Data Analytics Specialist' in Bangalore (in, 30d, title): 1 returned",
-      "[attempt 1] 64 raw -> 3 duplicates, 0 off-target titles removed -> 61 total kept"
+      "[attempt 1] 61 raw -> 1 duplicates, 0 off-target titles removed -> 60 total kept"
     ],
     "assumptions": [],
-    "warnings": [
-      "Some pay figures were hourly/daily/monthly and were annualised: {'month': 1, 'year': 3}."
-    ]
+    "warnings": []
   }
 }

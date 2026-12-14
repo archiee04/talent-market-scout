@@ -79,3 +79,10 @@ def test_misleading_period_cue_is_ignored_when_implausible():
     p = post(1, smin=1_500_000, smax=1_900_000, desc="Handle day-to-day reporting; paid 15-19 LPA a day one start")
     assert analytics.annual_salary(p, "INR") == (1_700_000, "year")
     assert analytics.annual_salary(post(2, smin=1, smax=1), "USD") is None  # junk figure
+
+
+def test_period_cue_ignored_when_raw_figure_is_clearly_annual():
+    # regression: "monthly" in the ad text next to a 12-20 LPA salary was read as per-month (1.92 crore/yr)
+    p = post(1, smin=1_200_000, smax=2_000_000, desc="Prepare monthly MIS reports")
+    assert analytics.annual_salary(p, "INR") == (1_600_000, "year")
+    assert analytics.annual_salary(post(2, smin=40_000, smax=40_000, desc="Rs 40,000 per month"), "INR") == (480_000, "month")
